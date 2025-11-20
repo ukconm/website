@@ -1,17 +1,17 @@
 ---
 layout: post
-title: "Presenting about Git and GitHub at BDARS"
+title: "BDARS Git and GitHub Presentation"
 date: 2025-11-17 19:30:00 +1000
 categories: talks
 ---
 
-# Presenting about Git and GitHub at BDARS
+# BDARS Git and GitHub Presentation
 
-On the 17th of November 2025 Sean presented at the Bayside District Amateur Radio Society about using Git and GitHub. The focus of his talk was in relation to amateur radio, and how Git and GitHub can be used to create personal websites and manage configurations for Radios and suchlike.
+On the 17th of November 2025, Sean presented Git and GitHub to members of the Bayside District Amateur Radio Society (BDARS). The focus of his talk was in relation to amateur radio, and how Git and GitHub can be used to create personal websites and manage configurations for Radios and similar.
 
-This was a unique opportunity to provide his knowledge as a software and platform engineer who uses these tools daily, to a group of people not quite familiar with them, but which would benefit their workflows significantly.
+This was a unique opportunity to provide his knowledge as a software and platform engineer, who uses these tools daily, to a group of people who would benefit from using Git & Github.
 
-For Amateur Radio operators, it is particularly advantageous to have a personal website to link to for a bio and for the social aspect of Amateur Radio. GitHub Pages is a great tool for this as it is free and accessible with minimal technical know-how.
+For Amateur Radio operators, it is useful to have a personal website for a bio and for the social aspects of Amateur Radio. GitHub Pages is a great tool for this as it is free and accessible with minimal technical know-how.
 
 ## Additional resources
 
@@ -33,16 +33,16 @@ Sean described how to build this website using GitHub pages. You can [view the s
 
 To get started, create a public GitHub repository, and add an `index.md` file in Markdown format. Example [here](https://github.com/SeanLMcCullough/personal-site/blob/main/index.md?plain=1).
 
-Then go into your repository settings and enable GitHub pages. In about a minute your page should be live!
+Next, in the public GitHub repository allocated for the web page, select "Settings" then "Pages" and enable GitHub pages. In about a minute your page should be live!
 
 GitHub uses [Jekyll](https://jekyllrb.com/), a static website framework, to generate webpages from a Markdown+HTML hybrid format. It is very powerful, and there are [many themes available](http://jekyllthemes.org/). When changes are made, a default GitHub action is triggered in your repository which will build and deploy your website.
 
 To add more content to your website [check out this guide](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-content-to-your-github-pages-site-using-jekyll)
 
-* by default, your site will use a `github.io` domain ([example](https://seanlmccullough.github.io/antennas/)). To use a custom domain you will have to own or reigster one, and point it to GitHub's DNS servers.
+* by default, your site will use a `github.io` domain. ([example](https://seanlmccullough.github.io/antennas/)). To use a custom domain you will have to own or register one, and point it to GitHub's DNS servers.
 
 ## Presentation slides
 
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSbm_WBlYCqpmeFCtXlP3YYOsDELi6oZp1RE87aesEoRZ-sbKyQsXC1Xrjp-rTZC9afU8ipUPzEgIt9/pubembed?start=true&loop=true&delayms=3000" frameborder="0" width="100%" height="839" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
-[Read more about our tech night here](https://bdars.org.au/events/technight-nov25-jpg/)
+[Read more about BDARS tech night here](https://bdars.org.au/events/technight-nov25-jpg/)
